@@ -47,7 +47,7 @@ If you are given an error message like `Metric "Common::ScreenWidth" is missing.
 
 ![Quarantine](https://i.imgur.com/EeWAgc4l.png)
 
-You've encountered a [known bug](https://github.com/stepmania/stepmania/issues/1299) that can be resolved by running a command from your Terminal.
+You've encountered a [known bug](https://github.com/stepmania/stepmania/issues/1299#issuecomment-275114142) that can be resolved by running a command from your Terminal.
 
 ## 6. Remove Quarantine Extended Attribute from SM5.1
 
