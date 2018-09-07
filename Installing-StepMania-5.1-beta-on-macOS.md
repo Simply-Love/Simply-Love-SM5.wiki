@@ -19,7 +19,7 @@ After this step, you should have the **.dmg** file in your *Downloads* folder.
 
 ## 2. Mount the *.dmg* and drag the folder to your Desktop
 
-Double-click the dmg you downloaded to mount it to your filesystem.  The window that automatically opens should show a single folder title `StepMania-5.1.0`.  Drag this folder to your Desktop.
+Double-click the dmg you downloaded to mount it in your filesystem.  The window that automatically opens should show a single folder titled `StepMania-5.1.0`.  Drag this folder to your Desktop.
 
 
 
