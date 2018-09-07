@@ -39,7 +39,7 @@ From the Apple Menu, go to `System Preferences...` and choose *Security & Privac
 
 
 
-## 5.  Attempt to run SM5.1 beta again
+## 5.  Attempt to run SM5.1 again
 
 Double-click the StepMania application on your Desktop to attempt to start it again.  If it starts to load songs, you can stop reading now and enjoy SM5.1 beta.
 
@@ -49,7 +49,7 @@ If you are given an error message like `Metric "Common::ScreenWidth" is missing.
 
 You've encountered a [known bug](https://github.com/stepmania/stepmania/issues/1299) that can be resolved by running a command from your Terminal.
 
-## 6. Remove Quarantine Extended Attribute from SM5.1 beta
+## 6. Remove Quarantine Extended Attribute from SM5.1
 
 For this step, you'll need to use your macOS Terminal.  You can find it by pressing <kbd>⌘</kbd> + <kbd>Spacebar</kbd> to bring up Spotlight Search, typing `Terminal`, and pressing <kbd>Return</kbd>.
 
