@@ -10,7 +10,6 @@ Unfortunately for macOS users, StepMania's macOS code hasn't kept up with the ti
 
 Start by downloading the macOS version of StepMania 5.1 beta from its GitHub page.
 
-  * [SM5.1-beta1](https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b1) (this is what will be used for the UPS4 tournament)
   * [SM5.1-beta2](https://github.com/stepmania/stepmania/releases/tag/v5.1.0-b2)
 
 After this step, you should have the **.dmg** file in your *Downloads* folder.
